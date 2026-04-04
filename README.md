@@ -10,7 +10,7 @@ avec fine-tuning de GPT-2 Medium et interface utilisateur via Gradio.
 - Fine-tuning de GPT-2 Medium
 - Interface interactive via Gradio
 
-## 🛠️ Technologies
+## 🛠️ Outils
 Python, PRAW, HuggingFace, Gradio, NLP
 
 ## 📊 Résultats
